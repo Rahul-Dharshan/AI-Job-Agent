@@ -1,0 +1,88 @@
+RAHUL PRIYADHARSHAN B
+AWS DATA ENGINEER (cid:127) Python (cid:127) SQL (cid:127) PySpark (cid:127) AWS Glue (cid:127) Amazon Redshift (cid:127) ETL/ELT Pipelines
+rahulpriyadharshanb@gmail.com | +91 9944487150 | Chennai, Tamil Nadu | linkedin.com/in/rahulpriyadharshanb
+PROFESSIONAL SUMMARY
+AWS Data Engineer with 2+ years of professional experience designing, building, and optimizing scalable ETL/ELT pipelines and
+cloud-native data solutions on AWS. Hands-on expertise in Python, SQL, PySpark, AWS Glue, Amazon S3, Amazon Redshift, and
+Apache Airflow to deliver high-quality, reliable, and insight-driven datasets for enterprise clients. Proven ability to automate complex
+data ingestion and transformation workflows, implement robust data quality validation frameworks, and enable business intelligence
+and analytics reporting. Foundational awareness of Generative AI concepts and their integration with data engineering workflows.
+TECHNICAL SKILLS
+Programming Languages: Python, SQL
+Cloud – AWS: Amazon S3, AWS Glue, AWS Glue Crawlers, AWS Lambda, Amazon Athena, Amazon Redshift, AWS CloudWatch,
+IAM, AWS Step Functions
+Data Engineering: ETL/ELT Development, Data Pipelines, Data Integration, Data Transformation, Data Validation, Data Quality, Data
+Warehousing, Batch Processing
+Big Data Technologies: PySpark, Apache Spark, Apache Airflow, Databricks, Spark SQL
+Databases: MySQL, PostgreSQL, SQL Server
+Analytics & Reporting: Power BI, Amazon QuickSight, Microsoft Excel
+Generative AI (Exposure): Large Language Models (LLMs), Prompt Engineering, Retrieval-Augmented Generation (RAG), Vector
+Databases, Amazon Bedrock
+Version Control & Tools: Git, GitHub, Jira, Jenkins, Jupyter Notebook, ServiceNow
+Soft Skills: Data Governance, Root Cause Analysis, Stakeholder Collaboration, Agile Methodologies
+PROFESSIONAL EXPERIENCE
+AWS Data Engineer | Centaur Billing IT Solution
+Aug 2024 – Present
+(cid:127) Designed, built, and maintained production-grade AWS ETL/ELT pipelines using AWS Glue, Python, SQL, Amazon S3, and
+Amazon Redshift to process and load large-scale structured and semi-structured enterprise billing datasets reliably and efficiently.
+(cid:127) Developed scalable data integration workflows ingesting data from REST APIs, relational databases, CSV and JSON files —
+enforcing schema validation, deduplication, and transformation logic across all data sources to maintain data integrity.
+(cid:127) Implemented automated data quality validation checks to proactively detect duplicate records, null values, schema mismatches, and
+inconsistencies before loading into reporting layers, improving overall data reliability and reducing downstream reporting errors.
+(cid:127) Developed and optimized PySpark transformation jobs involving multi-level filtering, complex joins, group-by aggregations, and data
+standardization — delivering clean, analytics-ready datasets for business stakeholders and BI teams.
+(cid:127) Automated batch processing pipeline scheduling and configured end-to-end monitoring and alerting with AWS CloudWatch,
+reducing manual interventions and enabling proactive issue detection before any business impact occurred.
+(cid:127) Optimized complex SQL queries, Redshift distribution keys, and sort keys to improve query performance and reduce compute costs
+for reporting and analytics workloads.
+(cid:127) Performed thorough root-cause analysis for ETL and data pipeline failures, documenting findings and implementing preventive
+measures to ensure compliance with data governance standards.
+(cid:127) Collaborated closely with business analysts, developers, and stakeholders to translate data requirements into reliable, scalable
+engineering solutions meeting SLA commitments.
+Process Associate | Kadamba Technologies
+Feb 2024 – Jul 2024
+(cid:127) Assisted in end-to-end data processing, validation, and operational workflows to maintain accuracy and integrity of data across
+multiple business systems and reporting dashboards.
+(cid:127) Supported analytics reporting activities by preparing, cleaning, and organizing datasets in Microsoft Excel — enabling faster
+turnaround on business reporting requirements.
+(cid:127) Participated in process improvement initiatives, identifying manual bottlenecks and proposing solutions to enhance operational
+efficiency across teams.
+(cid:127) Collaborated with cross-functional teams to ensure smooth execution of business operations and timely delivery of data outputs.
+PROJECTS
+Retail Banking Transaction Analytics Data Warehouse – Zenith Bank, Nigeria
+Aug 2024 – Present
+(cid:127) Designed and implemented an end-to-end transaction analytics data warehouse on AWS for Zenith Bank, ingesting daily retail
+banking transaction records from core banking systems, payment gateways, and flat files into a centralized Amazon Redshift
+warehouse.
+(cid:127) Built scalable AWS Glue ETL jobs using PySpark to cleanse, validate, and transform raw transaction data — applying business
+rules for transaction categorization, fraud flag enrichment, and account reconciliation before loading into Redshift fact and
+dimension tables.
+(cid:127) Implemented a multi-layer data quality validation framework with automated checks for duplicate transactions, missing account
+references, and amount mismatches — significantly reducing reconciliation errors and eliminating manual review effort for the
+bank's operations team.
+(cid:127) Designed Redshift schema with optimized distribution and sort keys for transaction aggregation queries, significantly improving
+query execution time for daily and month-end reporting workloads.
+(cid:127) Configured AWS CloudWatch dashboards and alarms for real-time pipeline health monitoring, ensuring consistent pipeline uptime
+and SLA compliance aligned with banking regulatory requirements.
+(cid:127) Collaborated with the bank's finance and risk stakeholders to deliver Power BI dashboards on top of Redshift, providing real-time
+visibility into transaction volumes, fraud KPIs, revenue trends, and collections.
+Technologies: AWS Glue, PySpark, Amazon Redshift, S3, CloudWatch, Python, SQL, Power BI, IAM
+Real-Time Loan & Credit Analytics Platform – Alliance Bank, Malaysia
+Personal Project
+(cid:127) Architected a multi-source loan and credit data ingestion pipeline on AWS for Alliance Bank, consolidating data from core banking
+APIs, credit bureau feeds, and CSV files into Amazon S3 raw zone using AWS Glue Crawlers for automated schema discovery and
+cataloging.
+(cid:127) Developed AWS Glue ETL jobs in PySpark to transform and load cleansed loan data into Amazon Redshift, implementing SCD
+Type 2 logic for customer dimension tables to preserve historical credit profiles and support trend analysis across loan products and
+regions.
+(cid:127) Automated daily pipeline orchestration using Apache Airflow, building DAGs with dependency management, retry logic, and failure
+alerting — significantly reducing data delivery lag and improving overall reporting SLA for the bank's credit risk and business
+stakeholders.
+(cid:127) Built Amazon QuickSight dashboards on top of Redshift views, delivering interactive KPI reports covering loan disbursement trends,
+EMI collection rates, NPA tracking, and credit portfolio performance across multiple regional branches.
+(cid:127) Implemented IAM role-based access controls and S3 bucket policies to enforce data security and ensure least-privilege access
+across all pipeline components — compliant with international banking data governance and security guidelines.
+Technologies: AWS Glue, Apache Airflow, Amazon Redshift, Amazon QuickSight, S3, Python, SQL, PySpark, IAM
+EDUCATION
+Bachelor of Computer Applications (BCA) | Bishop Heber College, Tiruchirappalli
+2020 – 2023
